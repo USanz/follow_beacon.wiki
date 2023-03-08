@@ -1,7 +1,7 @@
 # Introduction
 
 <a href="https://github.com/USanz/follow_beacon/blob/zenoh_nodes/doc/node_data_flow_scheme_3.png">
-<img src="https://github.com/USanz/follow_beacon/blob/zenoh_nodes/doc/node_data_flow_scheme_3.png" align="right" width="500"
+<img src="https://github.com/USanz/follow_beacon/blob/zenoh_nodes/doc/node_data_flow_scheme_3.png" align="right" width="600"
      alt="Quicksort code in Carbon. Follow the link to read more.">
 </a>
 
