@@ -1,6 +1,8 @@
 # Introduction
 
-This is a ROS2 package made and tested for **Foxy Fitzroy** distro. It's still in progress and there's no release yet, but it can be tested following the instructions explained in the other pages of this wiki.
+All the nodes and programs of this ROS2 package were tested using **Ubuntu 20.04 x84_64 GNU/Linux** and **ROS2 Foxy Fitzroy distro**.
+
+This project is still in progress and there's no official releases yet, but it can be tested following the instructions explained in the other pages of this wiki.
 
 > Note: before testing anything you should have installed all the needed requirements in explained in the [README.md](https://github.com/USanz/follow_beacon#requirements) file.
 
