@@ -57,22 +57,22 @@ ros2 launch turtlebot3_bringup rviz2.launch.py
 Once these steps have been done you can run the nodes one by one using the following commands:
 
 1. Run the image filter node:
-```
-ros2 run follow_beacon image_color_filter --ros-args -p display_gui:=true
-```
-> Note: You can adjust the color filter using the GUI (remember that the sliders represent a range of a HSV space color) or deactivate it changing the parameter display_gui:=false
+    ```
+    ros2 run follow_beacon image_color_filter --ros-args -p display_gui:=true
+    ```
+    > Note: You can adjust the color filter using the GUI (remember that the sliders represent a range of a HSV space color) or deactivate it changing the parameter display_gui:=false
 
 2. Run the centroid finder:
 
-```
-ros2 run follow_beacon operator_image
-```
+    ```
+    ros2 run follow_beacon operator_image
+    ```
 
 3. Run the velocity publisher:
 
-```
-ros2 run follow_beacon sink_motors
-```
+    ```
+    ros2 run follow_beacon sink_motors
+    ```
 
 
 
