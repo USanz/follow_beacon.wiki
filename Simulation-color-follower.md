@@ -1,12 +1,15 @@
 # Introduction
 
+<a href="https://github.com/USanz/follow_beacon/blob/zenoh_nodes/doc/node_data_flow_scheme.png">
+<img src="https://github.com/USanz/follow_beacon/blob/zenoh_nodes/doc/node_data_flow_scheme.png" align="right" width="400"
+     alt="Quicksort code in Carbon. Follow the link to read more.">
+</a>
+
 These nodes were made at first to test the behaviour on the simulation to then do the same with a real turtlebot3 burger robot.
 
 All the nodes in this section were tested using Gazebo, ROS2 Foxy Fitzroy distro and a turtlebot3 waffle model, so it's recommended to see this [tutorial](https://emanual.robotis.com/docs/en/platform/turtlebot3/simulation/) first.
 
-Here we can see a scheme of the nodes and the communications between them using ROS2 topics (DDS by default):
-
-![node_data_flow_scheme](https://github.com/USanz/follow_beacon/blob/zenoh_nodes/doc/node_data_flow_scheme.png)
+The image on the right is a scheme of the nodes and the communications between them using ROS2 topics (DDS by default)
 
 # Getting started
 
@@ -43,7 +46,7 @@ ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
 
 > Note: It's not mandatory to have this robot, you can have any other robot or model publishing an image in the topic "/camera/raw_image" and receiving Twist messages in the topic "/cmd_vel" in order to move itself.
 
-You can also launch rviz2 too to see the images and debug information:
+You can also launch rviz2 too to see the images and debug information by clicking on the "add" button, "by topic" window and then selecting the image you want to see ("/camera/image/raw", "/sources/image_filter/image" or "/debug/image/pixel_pos"):
 
 ```
 ros2 launch turtlebot3_bringup rviz2.launch.py
