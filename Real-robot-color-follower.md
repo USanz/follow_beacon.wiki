@@ -41,23 +41,26 @@ Once these steps have been done you can run the nodes one by one using the follo
     ```
     ros2 run follow_beacon camera_image_pub --ros-args --params-file <your_workspace_path>/src/follow_beacon/config/params.yaml
     ```
-    > Note: remember to test the filter before and change the values of the parameters in the [config/params.yaml](https://github.com/USanz/follow_beacon/blob/cam_img_pub_v0.1/config/params.yaml) file
+    > Note 1: you won't have to run this node if your turtlebot3 model already has a camera as the waffle model.
+
+    > Note 2: remember to test the filter before and change the values of the parameters in the [config/params.yaml](https://github.com/USanz/follow_beacon/blob/cam_img_pub_v0.1/config/params.yaml) file
 
  * In the computer:
 
    1. Run the image filter node:
    ```
-   ros2 run follow_beacon image_color_filter --ros-args -p display_gui:=false
+   ros2 run follow_beacon image_color_filter --ros-args --params-file <your_workspace_path>/src/follow_beacon/config/params.yaml
    ```
+   > Note: you can set the "display_gui" parameter in the [config/params.yaml](https://github.com/USanz/follow_beacon/blob/cam_img_pub_v0.1/config/params.yaml) file to True and run only this node to test the filter until you get the right values, then you can save them in the [config/params.yaml](https://github.com/USanz/follow_beacon/blob/cam_img_pub_v0.1/config/params.yaml) file and set the "display_gui" parameter to False again. You will have to stop the node and run it again order to apply the changes
 
    2. Run the centroid finder:
    ```
-   ros2 run follow_beacon operator_image
+   ros2 run follow_beacon operator_image --ros-args --params-file <your_workspace_path>/src/follow_beacon/config/params.yaml
    ```
 
    3. Run the velocity publisher:
    ```
-   ros2 run follow_beacon sink_motors
+   ros2 run follow_beacon sink_motors --ros-args --params-file <your_workspace_path>/src/follow_beacon/config/params.yaml
    ```
 
 
