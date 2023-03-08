@@ -1,7 +1,7 @@
 # Introduction
 
-<a href="https://github.com/USanz/follow_beacon/blob/zenoh_nodes/doc/node_data_flow_scheme.png">
-<img src="https://github.com/USanz/follow_beacon/blob/zenoh_nodes/doc/node_data_flow_scheme.png" align="right" width="400"
+<a href="https://github.com/USanz/follow_beacon/blob/zenoh_nodes/doc/node_data_flow_scheme_2.png">
+<img src="https://github.com/USanz/follow_beacon/blob/zenoh_nodes/doc/node_data_flow_scheme_2.png" align="right" width="700"
      alt="Quicksort code in Carbon. Follow the link to read more.">
 </a>
 
@@ -14,14 +14,15 @@ The image on the right is a scheme of the nodes and the communications between t
 First of all you will first have to clone this repository in your ROS2 workspace src folder, change your branch to the tag v0.1_color_filter and build it as it's explained in the [previous page](https://github.com/USanz/follow_beacon/wiki/Simulation-color-follower#getting-started).
 
 In this case we are using a turtlebot3 burger model with a camera plugged in. We'll need to do the same for the robot but in this case you will have to change the branch to cam_img_pub_v0.1:
-´´´
+
+```
 cd <your_workspace_path>/src
 git clone https://github.com/USanz/follow_beacon.git
 git checkout cam_img_pub_v0.1
 cd <your_workspace_path>
 colcon build --symlink-install --packages-select follow_beacon
 source <your_workspace_path>/install/setup.bash
-´´´
+```
 
 ***
 
