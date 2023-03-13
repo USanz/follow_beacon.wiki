@@ -4,7 +4,7 @@ All the nodes and programs of this ROS2 package were tested using **Ubuntu 20.04
 
 This project is still in progress and there's no official releases yet, but it can be tested following the instructions explained in the other pages of this wiki.
 
-> Note: before testing anything you should have installed all the needed requirements in explained in the [README.md](https://github.com/USanz/follow_beacon#requirements) file.
+> Note: before testing anything you should have installed all the needed requirements explained in the [README.md](https://github.com/USanz/follow_beacon#requirements) file.
 
 # Contents
 
