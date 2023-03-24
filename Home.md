@@ -14,8 +14,8 @@ This project is still in progress and there's no official releases yet, but it c
 
  3. [Real robot QR code follower (with and without using the zenoh-bridge-dds)](https://github.com/USanz/follow_beacon/wiki/3.-Real-robot-QR-code-follower)
 
- 4. [Real robot QR code follower using Zenoh](https://github.com/USanz/follow_beacon/wiki/4.-Real-robot-QR-code-follower-using-Zenoh)
+ 4. [Real robot QR code follower using Zenoh](https://github.com/USanz/follow_beacon/wiki/4.-Real-robot-QR-code-follower-using-Zenoh) (🚧 Work in progress in branches: "obstacle_avoidance" 🚧)
 
- 5. [Real robot QR code follower using Zenoh-flow](https://github.com/USanz/follow_beacon/wiki/5.-Real-robot-QR-code-follower-using-Zenoh-flow)
+ 5. [Real robot QR code follower using Zenoh-flow](https://github.com/USanz/follow_beacon/wiki/5.-Real-robot-QR-code-follower-using-Zenoh-flow) (🚧 Work in progress in branches: "zenoh-flow_nodes" and "zenoh-flow_obstacle_avoidance" 🚧)
 
 > Note: It's recommended to read paciently each part of the documentation because although sometimes the pages seem the same, there could be important changes you may haven't noticed as different branches or slightly different commands or information.
